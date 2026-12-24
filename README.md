@@ -1,8 +1,7 @@
 # Hello, I'm Bizu-ayehu
 <a href="www.linkedin.com/in/bizuayehu-moges"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I have a networking background (CCNA) and I'm preparing for a SOC Tier 1 role.
-This repository documents what I learn and practice.
+I'm a graduate of a cyber course with CCNA certification, with a focus on network security and traffic monitoring. Works with Wireshark, Kali Linux and Active Directory, and builds home labs to understand how attacks and defenses actually work. Looking for a student position/internship in the field of network security or SOC.
 
 ## Contents
 - [Windows security logs]
